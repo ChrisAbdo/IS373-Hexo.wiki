@@ -16,7 +16,7 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 
 - [2.0 Initiative](#10-initiative-secure-user-management-features)
   - [2.1 Epic 1: User Authentication System](#21-epic-1-user-authentication-system-login-and-registration)
-    - [2.1.1 User Story 1: User Registration](#211-user-story-1-user-registration)
+    - [2.1.1 User Story 1: User Registration](https://github.com/ChrisAbdo/IS373-Hexo/issues/1)
     - [2.1.2 User Story 2: User Login](#212-user-story-2-user-login)
     - [2.1.3 User Story 3: Password Reset](#213-user-story-3-password-reset)
   - [2.2 Epic 2: Enable Users to Register and Login with Feedback](#22-epic-2-enable-users-to-register-and-login-with-feedback)
