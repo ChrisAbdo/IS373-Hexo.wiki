@@ -14,14 +14,14 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 
 <br />
 
-- [2.0 Initiative](#10-initiative-secure-user-management-features)
-  - [2.1 Epic 1: User Authentication System](#21-epic-1-user-authentication-system-login-and-registration)
-    - [2.1.1 User Story 1: User Registration](https://github.com/ChrisAbdo/IS373-Hexo/issues/1)
-    - [2.1.2 User Story 2: User Login](#212-user-story-2-user-login)
-    - [2.1.3 User Story 3: Password Reset](#213-user-story-3-password-reset)
-  - [2.2 Epic 2: Enable Users to Register and Login with Feedback](#22-epic-2-enable-users-to-register-and-login-with-feedback)
-    - [2.2.1 User Story 1: Registration Feedback](#221-user-story-1-registration-feedback)
-    - [2.2.2 User Story 2: Error Handling in Registration](#222-user-story-2-error-handling-in-registration)
+- **2.0 Initiative - I want to be able to successfully register and login to this site with feedback.**
+  - 2.1 Epic (Registration): User Authentication
+    - [PR 2.1.1 User Story 1: Registration - User Registration](https://github.com/ChrisAbdo/IS373-Hexo/issues/1)
+    - [PR 2.1.2 User Story 2: Registration - Confirmation Message](https://github.com/ChrisAbdo/IS373-Hexo/issues/2)
+    - [PR 2.1.3 User Story 3: Registration - Error Messages](https://github.com/ChrisAbdo/IS373-Hexo/issues/3)
+  - 2.2 Epic 2 (Login): User Authentication
+    - [PR 2.2.1 User Story 1: Login - User Login](https://github.com/ChrisAbdo/IS373-Hexo/issues/4)
+    - [PR 2.2.2 User Story 2: Login - Feedback](https://github.com/ChrisAbdo/IS373-Hexo/issues/5)
 
 <br />
 
