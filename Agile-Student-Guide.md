@@ -103,7 +103,7 @@ This epic is part of a larger initiative to provide secure user management featu
 ==============
 # 2.1 Epic 1 - WSL2 + Acceptance Criteria
 
-Initiative: As a student, I want to access the WSL2 article and be able to navigate between the articles.
+**Initiative:** As a student, I want to access the WSL2 article and be able to navigate between the articles.
 
 2.1.1 User Story 1
 As a student, I want to be able to view the WSL2 article from the recent posts section to learn more about WSL2 and its importance.
@@ -113,7 +113,7 @@ Acceptance Criteria:
 - Clicking the title redirects you to the WSL2 article.
 
 2.1.2 User Story 2
-Initiative: As a student, I want to be able to go from this article to other articles in the recent section.
+As a student, I want to be able to go from this article to other articles in the recent section.
 
 Acceptance Criteria:
 - Other posts appear in the recent posts section
@@ -121,7 +121,7 @@ Acceptance Criteria:
 
 # 2.2 Epic 2 - Containerization + Acceptance Criteria
 
-As a student, I want to access the Containerization article and be able to navigate between the articles.
+**Initiative:** As a student, I want to access the Containerization article and be able to navigate between the articles.
 
 2.2.1 User Story 1
 As a student, I want to be able to view the Containerization article from the recent posts section to learn more about Containerization and its importance.
