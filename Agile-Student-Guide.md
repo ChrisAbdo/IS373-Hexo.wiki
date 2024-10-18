@@ -101,51 +101,42 @@ This epic is part of a larger initiative to provide secure user management featu
 
 
 ==============
-# Part 2
-## Initiative:
-I want to be able to successfully register and login to this site with feedback.
+# 2.1 Epic 1 - WSL2 + Acceptance Criteria
 
-## Epic 1: User Authentication  
-Enable users to register and login with confirmation and error feedback.
+Initiative: As a student, I want to access the WSL2 article and be able to navigate between the articles.
 
-### User Story 1: Registration
-**Description**: As a user, I want to enter my details (email, password) to register quickly.
+2.1.1 User Story 1
+As a student, I want to be able to view the WSL2 article from the recent posts section to learn more about WSL2 and its importance.
 
-**Acceptance Criteria**:
-- User can enter an email and password.
-- User clicks the register button to submit the form.
-- Registration is successful when valid details are entered.
+Acceptance Criteria:
+- The WSL2 article appears in the recent articles section
+- Clicking the title redirects you to the WSL2 article.
 
-### User Story 2: Registration
-**Description**: As a user, I want a confirmation message after registration to know it worked.
+2.1.2 User Story 2
+Initiative: As a student, I want to be able to go from this article to other articles in the recent section.
 
-**Acceptance Criteria**:
-- After successful registration, a confirmation message appears (e.g., “Registration successful!”).
-- Confirmation message is clear and visible on the screen.
+Acceptance Criteria:
+- Other posts appear in the recent posts section
+- Clicking a title will redirect to a different article
 
-### User Story 3: Registration
-**Description**: As a user, I want to see error messages if registration fails, so I know what to fix.
+# 2.2 Epic 2 - Containerization + Acceptance Criteria
 
-**Acceptance Criteria**:
-- If the email format is invalid, an error message appears (e.g., “Invalid email format”).
-- If the password doesn’t meet requirements, an error message appears (e.g., “Password must be 8+ characters”).
-- Error messages appear in real-time and guide users to correct inputs.
+As a student, I want to access the Containerization article and be able to navigate between the articles.
 
-### User Story 1: Login
-**Description**: As a user, I want to enter my credentials (email, password) to log in easily.
+2.2.1 User Story 1
+As a student, I want to be able to view the Containerization article from the recent posts section to learn more about Containerization and its importance.
 
-**Acceptance Criteria**:
-- User can enter a registered email and password.
-- User clicks the login button to submit.
-- Login is successful when correct credentials are provided.
+Acceptance Criteria:
+- The Containerization article appears in the recent articles section
+- Clicking the title redirects you to the Containerization article.
 
-### User Story 2: Login
-**Description**: As a user, I want feedback (success/error) when logging in to know if it worked.
+2.2.2 User Story 2
+As a student, I want to be able to go from this article to other articles in the recent section.
 
-**Acceptance Criteria**:
-- If login is successful, a success message appears (e.g., “Welcome back!”).
-- If login fails (wrong password/username), an error message appears (e.g., “Incorrect credentials, please try again”).
-- Error message guides the user on what went wrong.
+Acceptance Criteria:
+- Other posts appear in the recent posts section
+- Clicking a title will redirect to a different article
+
 
 ==============
 
