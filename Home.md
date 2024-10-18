@@ -16,11 +16,11 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 
 - **Links to issues:**
     - [2.1 Epic 1 - WSL2 + Acceptance Criteria](https://github.com/ChrisAbdo/IS373-Hexo/issues/8)
-      - [2.1.1 User Story 1](https://github.com/ChrisAbdo/IS373-Hexo/issues/9)
-      - [2.1.2 User Story 2](https://github.com/ChrisAbdo/IS373-Hexo/issues/10)
+      - [2.1.1 User Story 1 - Viewing article](https://github.com/ChrisAbdo/IS373-Hexo/issues/9)
+      - [2.1.2 User Story 2 - Navigating to other articles](https://github.com/ChrisAbdo/IS373-Hexo/issues/10)
     - [2.2 Epic 2 - Containerization + Acceptance Criteria](https://github.com/ChrisAbdo/IS373-Hexo/issues/11)
-      - [2.2.1 User Story 1](https://github.com/ChrisAbdo/IS373-Hexo/issues/12)
-      - [2.2.2 User Story 2](https://github.com/ChrisAbdo/IS373-Hexo/issues/13)
+      - [2.2.1 User Story 1 - Viewing article](https://github.com/ChrisAbdo/IS373-Hexo/issues/12)
+      - [2.2.2 User Story 2 - Navigating to other articles](https://github.com/ChrisAbdo/IS373-Hexo/issues/13)
 
 <br />
 
