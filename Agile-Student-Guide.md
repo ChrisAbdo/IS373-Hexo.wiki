@@ -85,6 +85,9 @@ Acceptance Criteria:
 Build a secure and functional user authentication system that allows users to register, verify their account, and log in to the platform, while ensuring database integrity and secure data handling.
 
 ---
+---
+### 3.1 Epic 1 - Kernel Navigation
+---
 
 ### Title: 
 **Kernel Articles Navigation**
@@ -101,7 +104,8 @@ Build a secure and functional user authentication system that allows users to re
 - [ ] Validate functionality of links on both desktop and mobile platforms.
 
 ---
-
+### 3.1.1 User Story 1 - Access Kernel Article from Recent Posts
+---
 ### Title: 
 **Access Kernel Article from Recent Posts**
 
@@ -125,7 +129,8 @@ Build a secure and functional user authentication system that allows users to re
 - [ ] Test the recent posts section for proper updates.
 
 ---
-
+### 3.1.2 User Story 2 - Navigate Between Kernel Articles
+---
 ### Title: 
 **Navigate Between Kernel Articles**
 
@@ -147,6 +152,63 @@ Build a secure and functional user authentication system that allows users to re
 - [ ] Test navigation functionality for seamless transition between articles.
 
 - [ ] Ensure cross-device compatibility for the navigation links.
+
+---
+### 3.2 Epic 2 - Virtualization Articles Navigation
+---
+### Title: 
+**Virtualization Articles Navigation**
+
+### Description:
+**As a student, I want to access and navigate between articles on virtualization technology to understand virtual machines and their use in modern computing.**
+
+### Tasks:
+
+- [ ] Ensure the Virtualization article is listed in the recent posts section.
+- [ ] Implement navigation links between articles on different virtualization topics.
+- [ ] Validate the responsiveness of navigation links. 
+
+---
+### 3.2.1 User Story 1 - Access Virtualization Article from Recent Posts
+---
+### Title: 
+**Access Virtualization Article from Recent Posts**
+
+### Description:
+**As a student, I want to access the Virtualization article from the recent posts section to learn about virtual machine technologies.**
+
+### Acceptance Criteria:
+
+- [ ] The "Virtualization" article is visible in the recent posts section.
+- [ ] Clicking the article link redirects the user to the Virtualization article page.
+- [ ] Ensure the recent posts section updates when new articles are published.
+
+### Tasks:
+
+- [ ] Make the "Virtualization" article link visible in recent posts.
+- [ ] Implement redirect functionality to the Virtualization article page.
+- [ ] Test the recent posts section for proper updates.
+
+---
+### 3.2.2 User Story 2 - Navigate Between Virtualization Articles
+---
+### Title: 
+**Navigate Between Virtualization Articles**
+
+### Description:
+**As a student, I want to navigate between Virtualization-related articles to gain a deeper understanding of the technology.**
+
+### Acceptance Criteria:
+
+- [ ] Navigation links for the next ("Containerization") and previous ("Kernel Overview") articles are visible at the bottom of the Virtualization article page.
+- [ ] Clicking the links moves the user between articles without errors.
+- [ ] Ensure the navigation links work across all devices and screen sizes.
+
+### Tasks:
+
+- [ ] Implement "Next" and "Previous" navigation links on the Virtualization article page.
+- [ ] Test navigation functionality to ensure seamless transitions.
+- [ ] Ensure navigation links are responsive on both desktop and mobile devices.
 
 ---
 ## Initiative:  
