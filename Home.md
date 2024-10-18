@@ -14,14 +14,13 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 
 <br />
 
-- **2.0 Initiative - I want to be able to successfully register and login to this site with feedback.**
-  - 2.1 Epic (Registration): User Authentication
-    - [PR 2.1.1 User Story 1: Registration - User Registration](https://github.com/ChrisAbdo/IS373-Hexo/issues/1)
-    - [PR 2.1.2 User Story 2: Registration - Confirmation Message](https://github.com/ChrisAbdo/IS373-Hexo/issues/2)
-    - [PR 2.1.3 User Story 3: Registration - Error Messages](https://github.com/ChrisAbdo/IS373-Hexo/issues/3)
-  - 2.2 Epic 2 (Login): User Authentication
-    - [PR 2.2.1 User Story 1: Login - User Login](https://github.com/ChrisAbdo/IS373-Hexo/issues/4)
-    - [PR 2.2.2 User Story 2: Login - Feedback](https://github.com/ChrisAbdo/IS373-Hexo/issues/5)
+- **Links to issues:**
+    - [2.1 Epic 1 - WSL2 + Acceptance Criteria](https://github.com/ChrisAbdo/IS373-Hexo/issues/8)
+      - [2.1.1 User Story 1](https://github.com/ChrisAbdo/IS373-Hexo/issues/9)
+      - [2.1.2 User Story 2](https://github.com/ChrisAbdo/IS373-Hexo/issues/10)
+    - [2.2 Epic 2 - Containerization + Acceptance Criteria](https://github.com/ChrisAbdo/IS373-Hexo/issues/11)
+      - [2.2.1 User Story 1](https://github.com/ChrisAbdo/IS373-Hexo/issues/12)
+      - [2.2.2 User Story 2](https://github.com/ChrisAbdo/IS373-Hexo/issues/13)
 
 <br />
 
