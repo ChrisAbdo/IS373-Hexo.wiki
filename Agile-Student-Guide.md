@@ -44,37 +44,45 @@ Acceptance Criteria:
 
 **Initiative:** As a student, I want to access the WSL2 article and be able to navigate between the articles.
 
-2.1.1 User Story 1
+**2.1.1 User Story 1**
+
 As a student, I want to be able to view the WSL2 article from the recent posts section to learn more about WSL2 and its importance.
 
-Acceptance Criteria:
-- The WSL2 article appears in the recent articles section
-- Clicking the title redirects you to the WSL2 article.
 
-2.1.2 User Story 2
+**Acceptance Criteria:**
+- [ ] The WSL2 article appears in the recent articles section
+- [ ] Clicking the title redirects you to the WSL2 article.
+
+**2.1.2 User Story 2**
+
+
 As a student, I want to be able to go from this article to other articles in the recent section.
 
-Acceptance Criteria:
-- Other posts appear in the recent posts section
-- Clicking a title will redirect to a different article
+**Acceptance Criteria:**
+- [ ] Other posts appear in the recent posts section
+- [ ] Clicking a title will redirect to a different article
 
 # 2.2 Epic 2 - Containerization + Acceptance Criteria
 
 **Initiative:** As a student, I want to access the Containerization article and be able to navigate between the articles.
 
-2.2.1 User Story 1
+**2.2.1 User Story 1**
+
+
 As a student, I want to be able to view the Containerization article from the recent posts section to learn more about Containerization and its importance.
 
-Acceptance Criteria:
-- The Containerization article appears in the recent articles section
-- Clicking the title redirects you to the Containerization article.
+**Acceptance Criteria:**
+- [ ] The Containerization article appears in the recent articles section
+- [ ] Clicking the title redirects you to the Containerization article.
 
-2.2.2 User Story 2
+**2.2.2 User Story 2**
+
+
 As a student, I want to be able to go from this article to other articles in the recent section.
 
 Acceptance Criteria:
-- Other posts appear in the recent posts section
-- Clicking a title will redirect to a different article
+- [ ] Other posts appear in the recent posts section
+- [ ] Clicking a title will redirect to a different article
 
 
 ==============
