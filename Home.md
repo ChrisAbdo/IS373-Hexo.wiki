@@ -4,12 +4,13 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 ## Wiki Breakdown
 
 **Links to issues:**
-    - [1.1 Epic 1 - Architecture Comparison + Acceptance Criteria]
-      - [1.1.1 User Story 1 - Understanding Docker containers](https://github.com/ChrisAbdo/IS373-Hexo/issues/20)
-      - [1.1.2 User Story 2 - Understanding Virtual Machines](https://github.com/ChrisAbdo/IS373-Hexo/issues/21)
-    - [1.2 Epic 2 - Performance Comparison + Acceptance Criteria]
-      - [1.2.1 User Story 1 - Docker's performance benefits](https://github.com/ChrisAbdo/IS373-Hexo/issues/22)
-      - [1.2.2 User Story 2 - Virtual Machines' performance drawbacks](https://github.com/ChrisAbdo/IS373-Hexo/issues/23)
+- [1.1 Epic 1 - Architecture Comparison + Acceptance Criteria]
+  - [1.1.1 User Story 1 - Understanding Docker containers](https://github.com/ChrisAbdo/IS373-Hexo/issues/20)
+  - [1.1.2 User Story 2 - Understanding Virtual Machines](https://github.com/ChrisAbdo/IS373-Hexo/issues/21)
+- [1.2 Epic 2 - Performance Comparison + Acceptance Criteria]
+  - [1.2.1 User Story 1 - Docker's performance benefits](https://github.com/ChrisAbdo/IS373-Hexo/issues/22)
+  - [1.2.2 User Story 2 - Virtual Machines' performance drawbacks](https://github.com/ChrisAbdo/IS373-Hexo/issues/23)
+
 
 <br />
 
