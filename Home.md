@@ -3,14 +3,13 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 
 ## Wiki Breakdown
 
-- [1.0 Initiative](#10-initiative-secure-user-management-features)
-  - [1.1 Epic 1: User Authentication System](#11-epic-1-user-authentication-system-login-and-registration)
-    - [1.1.1 User Story 1: User Registration](#111-user-story-1-user-registration)
-    - [1.1.2 User Story 2: User Login](#112-user-story-2-user-login)
-    - [1.1.3 User Story 3: Password Reset](#113-user-story-3-password-reset)
-  - [1.2 Epic 2: Enable Users to Register and Login with Feedback](#12-epic-2-enable-users-to-register-and-login-with-feedback)
-    - [1.2.1 User Story 1: Registration Feedback](#121-user-story-1-registration-feedback)
-    - [1.2.2 User Story 2: Error Handling in Registration](#122-user-story-2-error-handling-in-registration)
+**Links to issues:**
+    - [1.1 Epic 1 - Architecture Comparison + Acceptance Criteria]
+      - [1.1.1 User Story 1 - Understanding Docker containers]
+      - [1.1.2 User Story 2 - Understanding Virtual Machines]
+    - [1.2 Epic 2 - Performance Comparison + Acceptance Criteria]
+      - [1.2.1 User Story 1 - Docker's performance benefits]
+      - [1.2.2 User Story 2 - Virtual Machines' performance drawbacks]
 
 <br />
 
