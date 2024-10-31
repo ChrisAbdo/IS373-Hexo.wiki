@@ -34,6 +34,9 @@ Link to [Wiki](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Agile-Student-Guide 
 <br />
 
 ## Personas
-- [Alumni Persona](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Personas#alumni-persona)
-- [Current Student Persona](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Personas#current-student-persona)
-- [Professor Persona](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Personas#professor-keith-williams)
+- **Alumni Persona**  
+  - [Michael Chen](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Personas#michael-chen)
+- **Current Student Persona**  
+  - [Sarah Martinez](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Personas#sarah-martinez)
+- **Professor Persona**  
+  - [Professor Keith Williams](https://github.com/ChrisAbdo/IS373-Hexo/wiki/Personas#professor-keith-williams)
